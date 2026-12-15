@@ -49,6 +49,7 @@ web-design-final-project/
 │   └── style.css       All styles, organized into numbered sections
 ├── js/
 │   └── script.js       Menu, tabs, filter, lightbox, scroll reveal
+├── README.md           This file
 └── images/             Photos (resized for the web) and favicon
 ```
 
