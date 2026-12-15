@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Repertoire | Silk &amp; Steel</title>
+  <meta name="description" content="Six landmark works of Chinese classical dance: the solos Fan Dance Danqing, Luofu Xing and Dian Jiang Chun, and the dance dramas Only This Green, Dream of the Red Chamber and The Peony Pavilion.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@400;600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== Header (shared on all pages) ===== -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="brand" href="index.html">
+        <span class="brand__mark" aria-hidden="true">舞</span>
+        <span class="brand__text">
+          <span class="brand__name">Silk &amp; Steel</span>
+          <span class="brand__sub">Chinese classical dance</span>
+        </span>
+      </a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="repertoire.html" aria-current="page">Repertoire</a></li>
+        <li><a href="journey.html">My Journey</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <header class="page-header">
+      <div class="page-header__bg-char" aria-hidden="true">剧</div>
+      <div class="container">
+        <p class="eyebrow">Repertoire</p>
+        <h1>Works every classical dancer knows</h1>
+        <p class="lead">Three solos that are rites of passage for students, and three full-length dance dramas that brought classical dance to a new generation of audiences.</p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+
+        <!-- Filter buttons (script.js shows/hides .work items by data-type) -->
+        <div class="filter" role="group" aria-label="Filter works">
+          <button class="filter__btn is-active" type="button" data-filter="all" aria-pressed="true">All works</button>
+          <button class="filter__btn" type="button" data-filter="solo" aria-pressed="false">Solo dances</button>
+          <button class="filter__btn" type="button" data-filter="drama" aria-pressed="false">Dance dramas</button>
+        </div>
+
+        <div class="works">
+
+          <!-- ===== Solo 1 ===== -->
+          <article class="work reveal" data-type="solo">
+            <figure class="work__media">
+              <img src="images/solo-fan-dance.jpg" alt="A dancer in a low lunge sweeping a rainbow-colored silk fan, one arm raised behind her">
+            </figure>
+            <div>
+              <span class="work__type work__type--solo">Solo</span>
+              <h2 class="work__title">Danqing Fan Dance</h2>
+              <p class="work__en"><span class="cn">《扇舞丹青》</span> Shanwu Danqing · painting with a fan</p>
+              <p>One of the most famous solos in Chinese classical dance. The dancer uses a single fan as a brush, “splashing ink” across the stage as if painting a landscape or writing calligraphy, and at moments the fan becomes a sword.</p>
+              <p>It is often described as “dance on paper”: a fusion of classical dance with Chinese calligraphy, fan culture and sword play, and a clear showcase of <em>shenyun</em> body rhythm.</p>
+              <dl class="work__meta">
+                <dt>Music</dt><dd><em>High Mountains and Flowing Water</em>, one of China’s best-known ancient melodies</dd>
+                <dt>Prop</dt><dd>Silk fan, used as brush and sword</dd>
+                <dt>Known for</dt><dd>Wang Yabin’s award-winning performances since 2001; a signature work of the Beijing Dance Academy</dd>
+              </dl>
+            </div>
+          </article>
+
+          <!-- ===== Solo 2 ===== -->
+          <article class="work reveal" data-type="solo">
+            <figure class="work__media work__media--contain">
+              <img src="images/solo-luofu.jpg" alt="A smiling dancer in a pale blue costume holding a small red basket, one arm raised high">
+            </figure>
+            <div>
+              <span class="work__type work__type--solo">Solo</span>
+              <h2 class="work__title">The Ballad of Luofu</h2>
+              <p class="work__en"><span class="cn">《罗敷行》</span> Luofu Xing</p>
+              <p>Based on the Han-dynasty folk ballad <em>Mulberry by the Path</em>, about Qin Luofu, a young woman picking mulberry leaves whose beauty stops every passer-by, and who wittily turns away a powerful official.</p>
+              <p>The solo is bright and playful, with quick footwork and lively eyes, a good contrast to the slower, more lyrical pieces. It is also taught in Chinese high-school dance textbooks as an example of classical repertoire.</p>
+              <dl class="work__meta">
+                <dt>Source</dt><dd>Han-dynasty <em>yuefu</em> ballad <em>Mulberry by the Path</em></dd>
+                <dt>Character</dt><dd>Qin Luofu</dd>
+                <dt>Mood</dt><dd>Lively, confident, witty</dd>
+              </dl>
+            </div>
+          </article>
+
+          <!-- ===== Solo 3 ===== -->
+          <article class="work reveal" data-type="solo">
+            <figure class="work__media work__media--contain">
+              <img src="images/solo-dian-jiang-chun.jpg" alt="A dancer in a lavender gown leaning against a dark wooden chair, gazing into a small hand mirror">
+            </figure>
+            <div>
+              <span class="work__type work__type--solo">Solo</span>
+              <h2 class="work__title">Rouged Lips</h2>
+              <p class="work__en"><span class="cn">《点绛唇》</span> Dian Jiang Chun</p>
+              <p>Named after a classical <em>ci</em> poem tune, this solo uses just two props, a small hand mirror and a chair, to paint a vivid portrait of a young woman: her shyness, her daydreams and her longing.</p>
+              <p>The chair also lets the dancer build striking shapes in space, leaning, reaching and folding around it, so the stage composition becomes part of the character.</p>
+              <dl class="work__meta">
+                <dt>Title</dt><dd>A <em>cipai</em>, the name of a classical poem tune</dd>
+                <dt>Props</dt><dd>Hand mirror and chair</dd>
+                <dt>Mood</dt><dd>Delicate, intimate, dreamy</dd>
+              </dl>
+              <p class="credit">Photo: web image (watermark: 仙华发布 / Xianhua Release), used for educational purposes.</p>
+            </div>
+          </article>
+
+          <!-- ===== Drama 1 ===== -->
+          <article class="work reveal" data-type="drama">
+            <figure class="work__media work__media--contain">
+              <img src="images/drama-journey-landscape.jpg" alt="Dancers in pale green and deep blue robes with tall hair buns stretching their long sleeves wide in stage mist">
+            </figure>
+            <div>
+              <span class="work__type work__type--drama">Dance drama</span>
+              <h2 class="work__title">The Journey of a Legendary Landscape Painting</h2>
+              <p class="work__en"><span class="cn">《只此青绿》</span> Zhici Qinglü · “Only This Green” · a poetic dance drama</p>
+              <p>Inspired by <em>A Panorama of Rivers and Mountains</em> (also known as <em>A Thousand Li of Rivers and Mountains</em>), the blue-green landscape scroll that Song-dynasty painter Wang Ximeng completed at the age of eighteen. A modern museum researcher “unrolls the scroll” and travels back in time to meet the painter and the craftspeople behind his pigments, paper and brushes.</p>
+              <p>The dancers in mineral-green costumes become the mountains themselves. Their famous deep backbend, the “green waist,” went viral after the excerpt appeared on the 2022 CCTV Spring Festival Gala.</p>
+              <dl class="work__meta">
+                <dt>Premiere</dt><dd>20 August 2021, National Centre for the Performing Arts, Beijing</dd>
+                <dt>Creators</dt><dd>Choreographers Zhou Liya &amp; Han Zhen; China Oriental Performing Arts Group with the Palace Museum</dd>
+                <dt>Chapters</dt><dd>Scroll Unfolding · Seal Tracing · Silk Reeling · Minerals Exploring · Brush Making · Ink Grinding · Painting Alive</dd>
+                <dt>Reach</dt><dd>Hundreds of performances in China and abroad, including Lincoln Center in New York in September 2026</dd>
+              </dl>
+              <p class="credit">Photo: Production still with the show’s title calligraphy; © China Oriental Performing Arts Group. Used for educational purposes.</p>
+            </div>
+          </article>
+
+          <!-- ===== Drama 2 ===== -->
+          <article class="work reveal" data-type="drama">
+            <figure class="work__media work__media--contain">
+              <img src="images/drama-red-mansions.jpg" alt="A crowded stage scene from the dance drama, dancers in colorful robes gathered around a central figure">
+            </figure>
+            <div>
+              <span class="work__type work__type--drama">Dance drama</span>
+              <h2 class="work__title">A Dream of Red Mansions</h2>
+              <p class="work__en"><span class="cn">《红楼梦》</span> Hongloumeng</p>
+              <p>A dance version of Cao Xueqin’s great novel, known in English as <em>Dream of the Red Chamber</em>. Instead of retelling every plot turn, it uses Jia Baoyu as a “lens” to show the Twelve Beauties of Jinling, each in her own group dance: lives that bloom like flowers, or like fireworks, and fade at their brightest.</p>
+              <p>Its young audience often comes dressed in traditional <em>hanfu</em>. In September 2026 it made its New York debut at Lincoln Center, just uptown from NYU.</p>
+              <dl class="work__meta">
+                <dt>Premiere</dt><dd>2021, Jiangsu Centre for the Performing Arts</dd>
+                <dt>Directors</dt><dd>Li Xing &amp; Li Chao</dd>
+                <dt>Honors</dt><dd>Lotus Award for dance drama (2023); 400+ performances</dd>
+              </dl>
+              <p class="credit">Photo: Production still; © Jiangsu Centre for the Performing Arts. Used for educational purposes.</p>
+            </div>
+          </article>
+
+          <!-- ===== Drama 3 ===== -->
+          <article class="work reveal" data-type="drama">
+            <figure class="work__media work__media--contain">
+              <img src="images/drama-peony-pavilion.jpg" alt="Dancers in pale pink robes bending backward together, each holding a small peony, under the title calligraphy">
+            </figure>
+            <div>
+              <span class="work__type work__type--drama">Dance drama</span>
+              <h2 class="work__title">The Peony Pavilion</h2>
+              <p class="work__en"><span class="cn">《牡丹亭》</span> Mudanting</p>
+              <p>Adapted from the Ming-dynasty masterpiece by Tang Xianzu, the story of Du Liniang, who falls in love with a young scholar in a dream, dies of longing and returns to life for love. This version focuses on Du Liniang’s awakening as a woman as much as on the romance.</p>
+              <p>Director Li Xing, who also co-created <em>A Dream of Red Mansions</em>, distilled the 55-scene original into six core roles. A mirrored platform reaching into the audience lets the lovers’ first meeting happen right in front of the first rows.</p>
+              <dl class="work__meta">
+                <dt>Source</dt><dd>Tang Xianzu’s Kunqu opera <em>The Peony Pavilion</em> (1598)</dd>
+                <dt>Director</dt><dd>Li Xing; 20 months of creation</dd>
+                <dt>Leads</dt><dd>Hu Jie as Du Liniang, Luo Yuwen as Liu Mengmei</dd>
+              </dl>
+              <p class="credit">Photo: Production still with the show’s title calligraphy. Used for educational purposes.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer (shared on all pages) ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Silk &amp; Steel</h2>
+          <p>A personal site about Chinese classical dance by Helen Li, a dancer of fifteen-plus years and a member of NYU Asian Fusion Dance. Built as the final project for an NYU web design course.</p>
+        </div>
+        <div>
+          <h2>Pages</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="repertoire.html">Repertoire</a></li>
+            <li><a href="journey.html">My Journey</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Photo credits</h2>
+          <p>Performance and rehearsal photos of NYU Asian Fusion Dance are my own. Other stage and production photos belong to their photographers and companies and are used here for non-commercial, educational purposes, with watermarks kept where present (© Liu Haidong / Dance China; Xianhua Release; China Oriental Performing Arts Group; Jiangsu Centre for the Performing Arts; Xinhua; Baijiahao / 苏念历史达人).</p>
+        </div>
+      </div>
+      <p class="footer-bottom">© <span data-year>2026</span> Helen Li · Made with HTML, CSS Grid, Flexbox and JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
